@@ -27,6 +27,7 @@ const JOB_TITLES = [
   "Junior Brand Manager",
   "BIM Technician",
   "Business Development Manager",
+  "Client & Project Lead",
   "Data & BI Manager",
   "Chief Operating Officer",
   "Designer",
